@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ever Bridge Logistics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Ever Bridge Logistics</h1>
+    <p class="tagline">Connecting Cargo, Bridging Borders</p>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h2>Welcome</h2>
+    <p>Ever Bridge Logistics is your trusted partner in freight forwarding, warehousing, and supply chain solutions. We deliver excellence across borders.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>📦 Freight Forwarding</li>
+      <li>🏢 Warehousing</li>
+      <li>🔗 Supply Chain Management</li>
+      <li>🛃 Customs Clearance</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:everbridgelogistics@gmail.com">everbridgelogistics@gmail.com</a></p>
+    <p>Phone: +234 801 234 5678</p>
+    <p>Location: Lagos, Nigeria</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ever Bridge Logistics. All rights reserved.</p>
+  </footer>
+</body>
+</html>
